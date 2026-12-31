@@ -62,7 +62,3 @@ No personal notes or saved data are included in this repository.
 Restore the matching factory `JS/NOTES.JS` from your original SD-card backup. If you do not have that backup, the included `NOTES.STOCK` is the factory module preserved by this version; use it as `NOTES.JS` only if it matches your firmware. The custom companion files may then be removed. Keep your `MYNOTES.JSON` and `.BAK` if you may reinstall later.
 
 If the Notes screen reports a corrupt notes file, back up both the JSON and its backup before troubleshooting; don't delete or overwrite the only copy.
-
-## About this package
-
-Maintains the original November 2026 integrated Notes files byte-for-byte. Only the three required install files are provided in `JS/`. The previous unused `NOTES.PREV` version remains available in repository history, not in the install package. The factory module is a backup from the owner's device.
