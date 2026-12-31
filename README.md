@@ -2,6 +2,8 @@
 
 Adds personal notes to the original DATA → NOTES screen while keeping the factory Fallout notes, images and audio holotapes intact.
 
+![Custom Notes on the Pip-Boy 3000A in green monochrome](assets/custom-notes-preview.png)
+
 ## Install
 
 ### Option 1: Copy files directly to the SD card
