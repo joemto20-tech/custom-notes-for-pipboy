@@ -1,2 +1,5 @@
-# Auto detect text files and perform LF normalization
+# Preserve Espruino pretokenized install files byte-for-byte
 * text=auto
+/JS/NOTES.JS -text
+/JS/NOTES.STOCK -text
+/JS/NOTES_EDIT.JS -text
