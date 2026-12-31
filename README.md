@@ -55,4 +55,4 @@ If the Notes screen reports a corrupt notes file, back up both the JSON and its 
 
 ## About this package
 
-Maintains the original November 2026 integrated Notes files byte-for-byte. Only the three required install files are provided in `JS/`. The previous unused `NOTES.PREV` version remains available in repository history, not in the install package. This repository is private; the factory module is a backup from the owner's device.
+Maintains the original November 2026 integrated Notes files byte-for-byte. Only the three required install files are provided in `JS/`. The previous unused `NOTES.PREV` version remains available in repository history, not in the install package. The factory module is a backup from the owner's device.
